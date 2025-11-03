@@ -50,5 +50,4 @@ Please fork the repository and create a pull request.
 
 ## 🙋‍♂️ Author
 
-- 👨‍💻 Aman Kumar  
-- 📧 akt9802@gmail.com 
+- 👨‍💻 Vishal Gautam  
